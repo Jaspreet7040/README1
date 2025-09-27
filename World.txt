@@ -1,1 +1,2 @@
 This is working with VS-GIT
+This is second line 
